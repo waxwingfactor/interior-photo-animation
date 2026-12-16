@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Your rooms, in motion</title>
+<meta name="description" content="Four interior photographs animated into photoreal video clips and one vertical Reel, shown next to the original photos.">
+<meta property="og:title" content="Your rooms, in motion">
+<meta property="og:description" content="Four interior photographs animated into photoreal video clips and one vertical Reel, shown next to the original photos.">
+<meta property="og:image" content="https://waxwingfactor.github.io/interior-photo-animation/media/reel-poster-v1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F4EFE7; --ink: #1F1B17; --soft: #6B6157; --line: #D9D0C3; --frame: #1F1B17;
+    --g: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 15px/1.55 "Libre Franklin", system-ui, sans-serif; }
+  main { width: min(1120px, 100% - 32px); margin: 0 auto; padding: clamp(40px, 8vh, 84px) 0 clamp(48px, 8vh, 88px); }
+
+  header { text-align: center; max-width: 620px; margin: 0 auto clamp(28px, 5vh, 52px); }
+  h1, h2 { font-family: "Libre Caslon Display", Georgia, serif; font-weight: 400; margin: 0; letter-spacing: .005em; }
+  h1 { font-size: clamp(40px, 6.4vw, 68px); line-height: 1.02; }
+  header p { margin: 16px 0 0; color: var(--soft); font-size: 16px; }
+  h2 { font-size: clamp(26px, 3.4vw, 36px); text-align: center; margin-bottom: 6px; }
+  .lede { text-align: center; color: var(--soft); margin: 0 auto 22px; max-width: 560px; }
+
+  section + section { margin-top: clamp(48px, 9vh, 96px); padding-top: clamp(36px, 6vh, 64px); border-top: 1px solid var(--line); }
+
+  /* Frames have their video's exact aspect ratio; object-fit: contain never crops, also in fullscreen. */
+  .frame { position: relative; aspect-ratio: 9 / 16; background: var(--frame); border-radius: 6px; overflow: hidden; }
+  .frame video, .frame img { display: block; width: 100%; height: 100%; object-fit: contain; background: #000; border: 0; }
+  video:fullscreen, video:-webkit-full-screen { object-fit: contain; width: 100%; height: 100%; max-width: none; border-radius: 0; }
+
+  .reel { width: min(100%, calc(min(80vh, 760px) * 9 / 16)); margin: 0 auto; }
+  .reel .frame { box-shadow: 0 18px 44px rgba(31, 27, 23, .22); }
+  .cap { margin-top: 10px; text-align: center; color: var(--soft); font-size: 14px; }
+
+  .pairs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 4vw, 48px) clamp(20px, 3vw, 40px); }
+  .pair { margin: 0; min-width: 0; }
+  .pair .two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--g); }
+  .pair .lab { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); margin: 0 0 7px; }
+  .pair figcaption { margin-top: 12px; }
+  .pair figcaption b { display: block; font-weight: 600; font-size: 15px; }
+  .pair figcaption span { display: block; color: var(--soft); font-size: 14px; }
+
+  .notes { max-width: 640px; margin: 0 auto; color: var(--ink); }
+  .notes p { margin: 0 0 12px; }
+  .notes p:last-child { margin-bottom: 0; }
+
+  @media (max-width: 760px) {
+    .pairs { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 420px) {
+    .pair .two { gap: 8px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Your rooms, in motion</h1>
+    <p>Four photographs from your portfolio, animated and cut into one vertical Reel. Below it, each photo sits next to the clip made from it.</p>
+  </header>
+
+  <section id="reel">
+    <h2>The Reel</h2>
+    <p class="lede">Four rooms, one slow camera move each, music, 1080&times;1920 for Instagram.</p>
+    <figure class="reel" style="margin:0 auto">
+      <div class="frame"><video controls playsinline preload="metadata" poster="media/reel-poster-v1.jpg"><source src="media/reel-v1.mp4" type="video/mp4"></video></div>
+      <figcaption class="cap">19 seconds · four rooms from International Fusion and English Inspired</figcaption>
+    </figure>
+  </section>
+
+  <section id="pairs">
+    <h2>Photo and clip, side by side</h2>
+    <p class="lede">Each clip starts from your photo, cropped to 9:16. Furniture, art and architecture stay as photographed; only the camera, fabric, leaves, water and light move.</p>
+    <div class="pairs">
+      <figure class="pair">
+        <div class="two">
+          <div><p class="lab">Your photo</p><div class="frame"><img src="media/chair-photo.jpg" width="1012" height="1800" loading="lazy" alt="White armchair by a tall window with a linen curtain, original photograph"></div></div>
+          <div><p class="lab">Animated</p><div class="frame"><video class="loop" muted loop playsinline preload="metadata" poster="media/chair-clip-poster-v1.jpg" aria-label="White armchair by a tall window with a linen curtain, animated"><source src="media/chair-clip-v1.mp4" type="video/mp4"></video></div></div>
+        </div>
+        <figcaption><b>International Fusion · reading corner</b><span>Slow push-in; the linen curtain sways in a light breeze</span></figcaption>
+      </figure>
+      <figure class="pair">
+        <div class="two">
+          <div><p class="lab">Your photo</p><div class="frame"><img src="media/living-photo.jpg" width="1012" height="1800" loading="lazy" alt="Living room with a plum ceiling, a tall plant by the window and a grey sofa, original photograph"></div></div>
+          <div><p class="lab">Animated</p><div class="frame"><video class="loop" muted loop playsinline preload="metadata" poster="media/living-clip-poster-v1.jpg" aria-label="Living room with a plum ceiling, a tall plant by the window and a grey sofa, animated"><source src="media/living-clip-v1.mp4" type="video/mp4"></video></div></div>
+        </div>
+        <figcaption><b>International Fusion · living room</b><span>Slow push-in toward the window; the plant’s leaves stir</span></figcaption>
+      </figure>
+      <figure class="pair">
+        <div class="two">
+          <div><p class="lab">Your photo</p><div class="frame"><img src="media/bedroom-photo.jpg" width="1012" height="1800" loading="lazy" alt="Bedroom with a black four-poster bed and a brass Moroccan lantern, original photograph"></div></div>
+          <div><p class="lab">Animated</p><div class="frame"><video class="loop" muted loop playsinline preload="metadata" poster="media/bedroom-clip-poster-v1.jpg" aria-label="Bedroom with a black four-poster bed and a brass Moroccan lantern, animated"><source src="media/bedroom-clip-v1.mp4" type="video/mp4"></video></div></div>
+        </div>
+        <figcaption><b>English Inspired · bedroom</b><span>The camera moves into the room; the daylight warms</span></figcaption>
+      </figure>
+      <figure class="pair">
+        <div class="two">
+          <div><p class="lab">Your photo</p><div class="frame"><img src="media/bath-photo.jpg" width="1012" height="1800" loading="lazy" alt="Bath with floating rose petals beside a painted chair and an inlaid side table, original photograph"></div></div>
+          <div><p class="lab">Animated</p><div class="frame"><video class="loop" muted loop playsinline preload="metadata" poster="media/bath-clip-poster-v1.jpg" aria-label="Bath with floating rose petals beside a painted chair and an inlaid side table, animated"><source src="media/bath-clip-v1.mp4" type="video/mp4"></video></div></div>
+        </div>
+        <figcaption><b>International Fusion · bath</b><span>Near-still camera; rose petals drift on the water</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How these were made</h2>
+    <div class="notes">
+      <p>Image-to-video in Kling 4.0 from each photo at 1080&times;1920, with camera moves kept to slow push-ins so nothing outside your photo has to be invented. Every clip is checked frame by frame against its photo for redrawn details before it goes out.</p>
+      <p>Cut to the beat of the music, which is licensed for social use. Horizontal 16:9 versions are made the same way from your original files.</p>
+    </div>
+  </section>
+</main>
+<script>
+  // Pair clips are silent loops: play while on screen, pause when not; honour reduced motion.
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const loops = document.querySelectorAll('video.loop');
+  if (reduce) {
+    loops.forEach(v => { v.removeAttribute('autoplay'); v.controls = true; });
+  } else if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      const v = e.target;
+      if (e.isIntersecting) { v.play().catch(() => { v.controls = true; }); } else { v.pause(); }
+    }), { threshold: 0.35 });
+    loops.forEach(v => io.observe(v));
+  }
+</script>
+</body>
+</html>
